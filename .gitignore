@@ -1,0 +1,4 @@
+.playwright-mcp/
+*~
+*.sync-conflict-*
+conf.html
